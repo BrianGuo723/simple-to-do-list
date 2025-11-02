@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 My To-Do List</h1>
+            <p class="subtitle">Stay organized, one task at a time</p>
+        </header>
+
+        <!-- View Toggle -->
+        <div class="view-toggle">
+            <button id="activeViewBtn" class="toggle-btn active">Active Tasks</button>
+            <button id="archivedViewBtn" class="toggle-btn">Archived Tasks</button>
+        </div>
+
+        <!-- Add Task Form -->
+        <div class="add-task-section" id="addTaskSection">
+            <h2>Add New Task</h2>
+            <form id="taskForm">
+                <div class="form-group">
+                    <label for="taskName">Task Name *</label>
+                    <input
+                        type="text"
+                        id="taskName"
+                        placeholder="e.g., Buy groceries"
+                        required
+                    >
+                </div>
+                <div class="form-group">
+                    <label for="taskDescription">Description (optional)</label>
+                    <textarea
+                        id="taskDescription"
+                        rows="3"
+                        placeholder="Add details about this task..."
+                    ></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Add Task</button>
+            </form>
+        </div>
+
+        <!-- Tasks Container -->
+        <div class="tasks-container">
+            <div id="activeTasksView" class="tasks-view">
+                <h2>Active Tasks</h2>
+                <div id="activeTasks" class="tasks-list">
+                    <!-- Active tasks will be added here dynamically -->
+                </div>
+                <p class="empty-state" id="emptyActiveState">
+                    No active tasks. Add one above to get started! 🎉
+                </p>
+            </div>
+
+            <div id="archivedTasksView" class="tasks-view hidden">
+                <h2>Archived Tasks</h2>
+                <div id="archivedTasks" class="tasks-list">
+                    <!-- Archived tasks will be added here dynamically -->
+                </div>
+                <p class="empty-state" id="emptyArchivedState">
+                    No archived tasks yet.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
